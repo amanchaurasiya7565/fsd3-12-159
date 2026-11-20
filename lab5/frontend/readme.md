@@ -32,3 +32,7 @@ export default defineConfig({
 4. open src/index.css and remove alll contents then paste @import "tailwindcss"; as first line
 
 ```
+# Flow of Rendering
+```
+index.html ->  main.jsx ->  render App component from App.jsx
+```

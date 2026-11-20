@@ -20,7 +20,32 @@ function Product(props) {
   )
 }
   
+const User = () => {
+  const data = {
+    name: "Rajesh khanna ",
+    age: 32,
+    isAdmin: false,
+    theme: "dark",
+  };
+  return (
+    <>
+      <h1>Name : {data.name}</h1>
+      <h2>Age : { data.age}</h2>
+    </>
+  )
+}
 
+const Book = (props)=>  {
+  return (
+    <>
+      <p>Let us C</p>;
+      <h1>Book Name : {props.name}</h1>
+      <h1>Book Price :{props.price}</h1>
+      <h1>Book Author :{props.author}</h1>
+     
+    </>
+  )
+}
 function App() {
   const item = {
     name: "Mobile Phone",
@@ -35,11 +60,34 @@ function App() {
     review: "This is best laptop",
   };
 
+  const bookData = [
+    {
+    name: "c++",
+    author: "atrl",
+    price :" 324",
+    },
+    {
+    name: "pyhton",
+    author: "chaiaurcode",
+    price :" 524",
+  },
+    {
+    name: "js",
+    author: "rmrn",
+    price :" 234875",
+  },
+  ]
   return (
     <>
-      <Product{...item}/>
+      
       <h1>hello meri jaan</h1>
+      <Product{...item}/>
       <Hello />
+      <Book name="let us c" author=" Yashwant " price="355" />
+      <Book {...bookData[0]}/>
+      <Book {...bookData[1]}/>
+      <Book {...bookData[2]}/>
+      <User/>
       <Product{...item2} />
     </>
   )
@@ -49,3 +97,6 @@ function App() {
 // 
 
 export default App
+
+
+
