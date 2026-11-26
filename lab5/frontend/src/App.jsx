@@ -1,3 +1,5 @@
+import MyButton from "./MyButton";
+
 function Hello() {
   return (
     <>
@@ -80,7 +82,7 @@ function App() {
   return (
     <>
       
-      <h1>hello meri jaan</h1>
+      {/* <h1>hello meri jaan</h1>
       <Product{...item}/>
       <Hello />
       <Book name="let us c" author=" Yashwant " price="355" />
@@ -88,7 +90,9 @@ function App() {
       <Book {...bookData[1]}/>
       <Book {...bookData[2]}/>
       <User/>
-      <Product{...item2} />
+      <Product{...item2} /> */}
+
+      <MyButton/>
     </>
   )
 }
