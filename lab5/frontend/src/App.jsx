@@ -104,9 +104,12 @@
 
 import React from "react";
 import ProductList from "./components/ProductList";
+import Login from "./components/Login";
+import Login19 from "./components/Login19";
+import Registration from "./components/Registration";
 
 const App = () => {
-  return <ProductList />;
+  return <Registration/>;
 };
 
 export default App;
